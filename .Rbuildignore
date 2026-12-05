@@ -6,3 +6,5 @@
 ^docs$
 ^pkgdown$
 ^\.ccache$
+^\.clang-format$
+^\.clang-format-ignore$
